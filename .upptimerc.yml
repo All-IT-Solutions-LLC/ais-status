@@ -1,31 +1,34 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# All IT Solutions LLC - public service status (Upptime). Owner directive 2026-11-29 § 7.
+# Every target is a verified public production URL (GET, unauthenticated). No internal hosts, no credentials, no customer data.
+owner: All-IT-Solutions-LLC
+repo: ais-status
+user-agent: ais-status-monitor
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: AIS corporate website
+    url: https://allitsolutions.us
+  - name: TalentOS
+    url: https://talentos.allitsolutions.net
+  - name: TalentOS API
+    url: https://api.allitsolutions.net/api/health
+  - name: TalentOS Careers
+    url: https://careers.allitsolutions.net
+  - name: SignalOps
+    url: https://sales.allitsolutions.net
+  - name: AIS Meeting Portal
+    url: https://sales.allitsolutions.net/meet
+# AIS AI Watch, AIS App Builder and MyTownCircle are added once their production hosts are verified (not before).
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.allitsolutions.net
+  name: AIS Status
+  introTitle: "All IT Solutions service status"
+  introMessage: "Live availability of TalentOS, SignalOps, Careers and the AIS website. Support: support@allitsolutions.us"
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: Support
+      href: mailto:support@allitsolutions.us
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+assignees: []
+i18n: {}
