@@ -17,7 +17,11 @@ sites:
     url: https://sales.allitsolutions.net
   - name: AIS Meeting Portal
     url: https://sales.allitsolutions.net/meet
-# AIS AI Watch, AIS App Builder and MyTownCircle are added once their production hosts are verified (not before).
+  # MyTownCircle (P3, preserved): a DB-backed endpoint, because /api/health stays "ok" when the database is down.
+  # Switch to https://api.mytowncircle.com/api/health/deep once mytowncircle PR #24 is deployed.
+  - name: MyTownCircle API (database)
+    url: https://api.mytowncircle.com/api/events?when=upcoming
+# AIS AI Watch and AIS App Builder are added once their production hosts are verified (not before).
 
 status-website:
   cname: status.allitsolutions.net
