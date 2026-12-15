@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/allitsolutions.us.ico",
     "slug": "ais-corporate-website",
     "status": "down",
-    "uptime": "96.17%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "91.50%",
-    "uptimeMonth": "96.17%",
-    "uptimeYear": "96.17%",
+    "uptime": "96.00%",
+    "uptimeDay": "97.19%",
+    "uptimeWeek": "91.10%",
+    "uptimeMonth": "96.00%",
+    "uptimeYear": "96.00%",
     "time": 286,
     "timeDay": 326,
     "timeWeek": 259,
@@ -17,7 +17,8 @@
     "timeYear": 286,
     "dailyMinutesDown": {
       "2026-12-14": 346,
-      "2026-12-13": 511
+      "2026-12-13": 511,
+      "2026-12-15": 40
     }
   },
   {
