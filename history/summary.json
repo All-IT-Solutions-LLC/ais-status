@@ -4,15 +4,15 @@
     "url": "https://allitsolutions.us",
     "icon": "https://icons.duckduckgo.com/ip3/allitsolutions.us.ico",
     "slug": "ais-corporate-website",
-    "status": "up",
-    "uptime": "93.49%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "93.76%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "82.36%",
-    "uptimeMonth": "93.49%",
-    "uptimeYear": "93.49%",
+    "uptimeMonth": "93.76%",
+    "uptimeYear": "93.76%",
     "time": 257,
     "timeDay": 132,
-    "timeWeek": 226,
+    "timeWeek": 220,
     "timeMonth": 257,
     "timeYear": 257,
     "dailyMinutesDown": {
@@ -20,7 +20,8 @@
       "2026-12-13": 511,
       "2026-12-16": 470,
       "2026-12-15": 418,
-      "2026-12-18": 33
+      "2026-12-18": 33,
+      "2026-12-19": 0
     }
   },
   {
@@ -54,7 +55,7 @@
     "uptimeYear": "100.00%",
     "time": 202,
     "timeDay": 70,
-    "timeWeek": 207,
+    "timeWeek": 212,
     "timeMonth": 202,
     "timeYear": 202,
     "dailyMinutesDown": {}
@@ -72,7 +73,7 @@
     "uptimeYear": "100.00%",
     "time": 196,
     "timeDay": 67,
-    "timeWeek": 189,
+    "timeWeek": 187,
     "timeMonth": 196,
     "timeYear": 196,
     "dailyMinutesDown": {}
