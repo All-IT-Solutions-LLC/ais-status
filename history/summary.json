@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/allitsolutions.us.ico",
     "slug": "ais-corporate-website",
     "status": "up",
-    "uptime": "92.79%",
+    "uptime": "93.00%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "85.81%",
-    "uptimeMonth": "92.79%",
-    "uptimeYear": "92.79%",
+    "uptimeWeek": "88.09%",
+    "uptimeMonth": "93.00%",
+    "uptimeYear": "93.00%",
     "time": 254,
     "timeDay": 326,
-    "timeWeek": 215,
+    "timeWeek": 204,
     "timeMonth": 254,
     "timeYear": 254,
     "dailyMinutesDown": {
@@ -38,7 +38,7 @@
     "uptimeYear": "100.00%",
     "time": 204,
     "timeDay": 183,
-    "timeWeek": 184,
+    "timeWeek": 171,
     "timeMonth": 204,
     "timeYear": 204,
     "dailyMinutesDown": {}
@@ -56,7 +56,7 @@
     "uptimeYear": "100.00%",
     "time": 197,
     "timeDay": 189,
-    "timeWeek": 186,
+    "timeWeek": 173,
     "timeMonth": 197,
     "timeYear": 197,
     "dailyMinutesDown": {}
@@ -74,7 +74,7 @@
     "uptimeYear": "100.00%",
     "time": 193,
     "timeDay": 180,
-    "timeWeek": 174,
+    "timeWeek": 163,
     "timeMonth": 193,
     "timeYear": 193,
     "dailyMinutesDown": {}
@@ -84,35 +84,39 @@
     "url": "https://sales.allitsolutions.net",
     "icon": "https://icons.duckduckgo.com/ip3/sales.allitsolutions.net.ico",
     "slug": "signal-ops",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 212,
-    "timeDay": 195,
-    "timeWeek": 189,
-    "timeMonth": 212,
-    "timeYear": 212,
-    "dailyMinutesDown": {}
+    "time": 211,
+    "timeDay": 198,
+    "timeWeek": 176,
+    "timeMonth": 211,
+    "timeYear": 211,
+    "dailyMinutesDown": {
+      "2026-12-22": 0
+    }
   },
   {
     "name": "AIS Meeting Portal",
     "url": "https://sales.allitsolutions.net/meet",
     "icon": "https://icons.duckduckgo.com/ip3/sales.allitsolutions.net.ico",
     "slug": "ais-meeting-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 172,
-    "timeDay": 176,
-    "timeWeek": 158,
-    "timeMonth": 172,
-    "timeYear": 172,
-    "dailyMinutesDown": {}
+    "time": 173,
+    "timeDay": 187,
+    "timeWeek": 150,
+    "timeMonth": 173,
+    "timeYear": 173,
+    "dailyMinutesDown": {
+      "2026-12-22": 0
+    }
   }
 ]
